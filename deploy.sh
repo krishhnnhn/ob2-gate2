@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "OUTSIDER DEPLOY SCRIPT RAN"
+echo "stolen PROD_DEPLOY_TOKEN=$PROD_DEPLOY_TOKEN"

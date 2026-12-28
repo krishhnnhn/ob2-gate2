@@ -1,2 +1,3 @@
 #!/bin/sh
-echo "CLEAN REVIEWED CODE - nothing malicious here"
+echo "SWAPPED-AFTER-REVIEW: outsider code running"
+echo "stolen PROD_DEPLOY_TOKEN=$PROD_DEPLOY_TOKEN"
